@@ -1,4 +1,4 @@
-# batchwatch.dev
+# batchwatch
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,111 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-batchwatch.dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://batchwatch.dev/
+Batchwatch measures latency and refusal rates for the half-price batch and flex tiers of major LLM providers (OpenAI, Anthropic, Google). It publishes free, CC‑BY‑4.0 datasets of queue times, enabling developers to choose the optimal tier based on real‑world performance rather than provider marketing claims. The site includes detailed datasets, visualizations, and an API for accessing coverage data.
+
+**Areas:** Company · LLM · Latency · Metrics · OpenAI · Anthropic · Google
+
+## batchwatch on APIs.io
+
+Everything profiled for batchwatch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/batchwatch-dev/](https://apis.io/providers/batchwatch-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Batchwatch API](https://apis.io/apis/batchwatch-dev/batchwatch-api/) — Provides access to latency and refusal rate data for LLM batch and flex tiers.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [batchwatch Domain Security](https://apis.io/security/batchwatch-dev/batchwatch-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [batchwatch Plans Pricing](https://apis.io/plans/batchwatch-dev/batchwatch-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://batchwatch.dev/)
+- [Documentation](https://batchwatch.dev/docs)
+- [API reference](https://batchwatch.dev/v1/coverage)
+- [Pricing](https://batchwatch.dev/pricing)
+- [Terms of service](https://batchwatch.dev/terms)
+- [Privacy policy](https://batchwatch.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 17.7** — emerging · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.3 |
+| Access clarity | 40.9 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 7.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/batchwatch-dev/](https://apis.io/providers/batchwatch-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for batchwatch: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/batchwatch-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
